@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Condensed Matter Physics, University of Chinese Academy of Sciences
+* Ph.D. student in Condensed Matter Physics, University of Chinese Academy of Sciences
 * B.S. in Applied Physics, Fuzhou University, 2026
 
 Publications

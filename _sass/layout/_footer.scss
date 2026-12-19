@@ -16,105 +16,24 @@
   color: var(--global-text-color-light);
 
   footer {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 4px 16px;
     max-width: $x-large;
     margin: 0 auto;
     padding: 7px 1em;
     font-family: $global-font-family;
     font-size: 12px;
     line-height: 1.5;
-  }
-
-  a {
-    color: inherit;
-    text-decoration: none;
-
-    &:hover {
-      text-decoration: underline;
-    }
-
-    &:focus-visible {
-      outline: 2px solid currentColor;
-      outline-offset: 3px;
-    }
-  }
-
-  .fas,
-  .fab,
-  .far,
-  .fal {
-    color: inherit;
+    text-align: center;
   }
 }
 
-.page__footer-copyright {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0 5px;
-  min-width: 0;
-}
-
-.page__footer-follow {
-  ul {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  li {
-    margin: 0;
-    padding: 0;
-    font-family: inherit;
-    font-size: inherit;
-    text-transform: none;
-  }
-
-  li + li::before {
-    content: none;
-  }
-
-  a {
-    padding: 0;
-    font-weight: normal;
-    white-space: nowrap;
-  }
-}
-
+.page__footer-copyright,
 .page__footer-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-  font-size: 11px;
+  display: inline-block;
 }
 
 @media screen and (max-width: 768px) {
-  .page__footer {
-    footer {
-      justify-content: center;
-      gap: 3px 12px;
-      padding: 6px 12px;
-      font-size: 11px;
-    }
-
-    .page__footer-copyright {
-      order: -1;
-      flex-basis: 100%;
-      justify-content: center;
-      text-align: center;
-    }
-
-    .page__footer-follow-label {
-      display: none;
-    }
+  .page__footer footer {
+    padding: 6px 12px;
+    font-size: 11px;
   }
 }
