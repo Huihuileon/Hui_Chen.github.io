@@ -34,7 +34,8 @@
   }
 }
 
-#main.home {
+#main.home,
+#main.profile-archive {
   @include breakpoint(max-width ($large - 1px)) {
     margin-top: 1.25em;
 
@@ -45,8 +46,9 @@
   }
 
   @include breakpoint($large) {
-    // Shift the introduction half a column without changing the line length.
-    > .page {
+    // Keep the title and text column aligned across the three profile pages.
+    > .page,
+    > .archive {
       @include prefix(1 of 12);
       @include suffix(1.5 of 12);
     }
