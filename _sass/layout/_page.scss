@@ -34,6 +34,25 @@
   }
 }
 
+#main.home {
+  @include breakpoint(max-width ($large - 1px)) {
+    margin-top: 1.25em;
+
+    > .sidebar {
+      margin-top: 0;
+      margin-bottom: 2.25em;
+    }
+  }
+
+  @include breakpoint($large) {
+    // Shift the introduction half a column without changing the line length.
+    > .page {
+      @include prefix(1 of 12);
+      @include suffix(1.5 of 12);
+    }
+  }
+}
+
 .page__title {
   margin-top: 0;
   line-height: 1;
